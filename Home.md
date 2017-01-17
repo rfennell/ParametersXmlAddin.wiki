@@ -1,3 +1,5 @@
+# Using Parameters XML Addin for Visual Studio
+
 When you using MSdeploy you should create a parameters.xml file that exposes your web.config settings at the time of installation. This enables good deployment habits, making it easier to set system specific values using deployment tools. The problem is that this file is a pain to write, it is series of XML blocks that contain XPath to find the entries to replace, typo’s are easy to introduce. 
 
 If you install this VSIX package and you right click on a web.config file you will see an option to generate a parameters.xml file, click it, if the file does not exist it will be generated and added to the project. Entries will be made for all appSettings and any custom applicationSettings blocks replacing the values with __TAGS__ to be set via Release Management or your tool of choice.
