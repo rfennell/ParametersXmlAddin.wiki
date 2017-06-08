@@ -63,5 +63,6 @@ With Version 1.4.x two option settings were added. These can be access via Visua
 Two options are available
 - Make Tokens Uppercase - if true (the default) all tokens are in the form __TOKEN__, if false tokens reflect the case of the web.config entries
 - Generate Descriptions - if true (the default) a description added for each entry, if false the description is left blank
+- Delimiter - defaults to __, can be changed so that the inserted values to replace use a different delimiter to avoid clashes with other text replacement systems. It is recommended that if this is changed any previously generated parameters.xml are fully regenerated.
 
 So the tool won’t do everything, but should get you close to the file you need.
