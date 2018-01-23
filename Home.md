@@ -2,7 +2,11 @@
 
 ## Why does this add-in exist?
 
-When you using MSdeploy you should create a parameters.xml file that exposes your web.config settings at the time of installation. This enables good deployment habits, making it easier to set system specific values using deployment tools. The problem is that this file is a pain to write, it is series of XML blocks that contain XPath to find the entries to replace, typo’s are easy to introduce. 
+When you using MSdeploy you should create a parameters.xml file that exposes your web.config settings at the time of installation. This enables good deployment habits, making it easier to set system specific values using deployment tools. The problem is that this file is a pain to write, it is series of XML blocks that contain XPath to find the entries to replace, typo’s are easy to introduce.
+
+## What's new in 1.7 - app.config support
+
+With Version 1.7 the add-in has been modified so that the parameters.xml can also be generated from an app.config file, as well as a web.config. This is to support a use case on a project I am involved in where PowerShell will be used to transform configuration files based on the parameters.xml - more details and worked example will follow. 
 
 ## Installation 
 
