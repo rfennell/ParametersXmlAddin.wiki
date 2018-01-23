@@ -4,11 +4,7 @@
 
 When you using MSdeploy you should create a parameters.xml file that exposes your web.config settings at the time of installation. This enables good deployment habits, making it easier to set system specific values using deployment tools. The problem is that this file is a pain to write, it is series of XML blocks that contain XPath to find the entries to replace, typo’s are easy to introduce.
 
-## What's new in 1.7 - app.config support
-
-With Version 1.7 the add-in has been modified so that the parameters.xml can also be generated from an app.config file, as well as a web.config. This is to support a use case on a project I am involved in where PowerShell will be used to transform configuration files based on the parameters.xml - more details and worked example will follow. 
-
-## Installation 
+## Installation & Usage
 
 The best way to install this add-in via the [Visual Studio Marketplace](https://marketplace.visualstudio.com/items?itemName=RichardFennellMVP.ParametersXmlGenerator). 
 
@@ -70,3 +66,15 @@ Two options are available
 - Delimiter - defaults to __, can be changed so that the inserted values to replace use a different delimiter to avoid clashes with other text replacement systems. It is recommended that if this is changed any previously generated parameters.xml are fully regenerated.
 
 So the tool won’t do everything, but should get you close to the file you need.
+
+## What's new in 1.7 - app.config support
+
+With Version 1.7 the add-in has been modified so that the parameters.xml can also be generated from an app.config file, as well as a web.config. This is to support a use case on a project I am involved in where PowerShell will be used to transform configuration files based on the parameters.xml - more details and worked example will follow.
+
+If the parameters.xml file is generated from an app.config, then the scope in the parameters.xml entries will be 
+
+> scope="\\app.config$" 
+
+as opposed to
+
+> scope="\\web.config$"  
